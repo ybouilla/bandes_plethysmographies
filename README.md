@@ -1,8 +1,24 @@
 # Scripts pour l'étude de la respiration aux moyen de bandes de pléthysmographies.
 
-ce projet contient :
-- [les scripts permettant de calibrer les bandes de pléthysmographie pour la](excel_tool/)
+## Introduction & contexte:
+De nombreux dispositifs médicaux non invasifs sont aujourd'hui utilisés dans la prise en charge de la détresse respiratoire, tels que l'Optiflow (oxygénothérapie nasale à haut débit), les masques Venturi ou encore les systèmes de type Helmet. Cependant, il reste difficile de comparer objectivement ces différentes stratégies thérapeutiques, notamment en raison de la difficulté à mesurer le volume courant pendant leur utilisation. En effet, les méthodes conventionnelles de mesure du débit respiratoire, telles que la pneumotachographie, ne sont généralement pas compatibles avec ces dispositifs.
+
+Ce dépôt propose une approche alternative basée sur l'utilisation de bandes de pléthysmographie thoraco-abdominale. Ces dernières permettent d'estimer le volume courant à partir des variations de volume du thorax et de l'abdomen, offrant ainsi un moyen non invasif de caractériser la mécanique respiratoire et de suivre l'évolution de la détresse respiratoire au cours du traitement.
+
+En complément de l'estimation du volume courant, ces bandes permettent également de quantifier l'asynchronisme thoraco-abdominal, un marqueur de l'altération de la mécanique respiratoire, associé à la sévérité de la détresse respiratoire.
+
+L'objectif est ainsi de proposer des outils permettant une évaluation quantitative, non invasive et reproductible de la fonction respiratoire, afin de faciliter le suivi des patients et la comparaison des différentes stratégies de prise en charge.
+
+Ce projet contient :
+- [les scripts permettant de calibrer les bandes de pléthysmographie dans le cadre de la détresse respiratoire](excel_tool/)
 - [les scripts permettant de calculer l'angle de phase (Konno & Mead)](matlab_tools)
+
+
+**Presentation de l'application**:
+
+<img src="./img/animation1_bande_plethysmo.gif" width="50%" height="50%">
+
+<img src="./img/animation2.gif" width="50%" height="50%">
 
 # 1. Calibrations de bandes_plethysmographies pour l'estimation du volume courant
 Calibrations de bandes de plethysmographies
